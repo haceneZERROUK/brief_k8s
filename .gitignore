@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+
+# IDE & Editeurs
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Docker (si tu as des logs locaux)
+docker-compose.override.yml
+
+# Système
+Thumbs.db
